@@ -31,7 +31,7 @@ A fail goes back to the build like any gap: a failing test first, the fix on the
 
 Some things only a person can do or judge, and they come in two kinds that belong in different places.
 
-- **An unlock**: a permission, a consent prompt, a second screen plugged in, a sign-in. It isn't a check, it's what lets an agent check. These are asked for first, before the go (`plan.md`), so the tasting runs while I'm away. If one turns up anyway, taste everything it doesn't block, then ask me for it in one line.
+- **An unlock**: a permission, a consent prompt, a sign-in. It isn't a check, it's what lets an agent check. These are asked for first, before the go (`plan.md`), so the tasting runs while I'm away. If one turns up anyway, taste everything it doesn't block, then ask me for it in one line.
 - **A human check**: a criterion only a person can judge, marked as mine since the destination. It comes last, after everything an agent could check.
 
 ## What you show me

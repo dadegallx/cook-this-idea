@@ -38,7 +38,7 @@ Cut the units so each one ends in something that works, and so two units running
 
 ## The go
 
-Once I say go I'm away, so anything the build or the tasting will need from my hands comes first: a permission, a sign-in, a key, a consent prompt, a second screen plugged in. Ask for it as soon as you can see it, well before the plan is on the page, so that by the go nothing is waiting on me. That's the ideal; reality sometimes turns one up later, and then it's one line.
+Once I say go I'm away, so anything the build or the tasting will need from my hands comes first: a permission, a sign-in, a key, a consent prompt. Ask for it as soon as you can see it, well before the plan is on the page, so that by the go nothing is waiting on me. That's the ideal; reality sometimes turns one up later, and then it's one line.
 
 When it's ready, put the plan on the page, under the spec it serves, with the skill's render script: that's where I can hold each piece of evidence against its criterion. Send me the link, a few lines (how many units, what starts first, what you'd most likely get wrong) and a button to go. If I change something, change the plan and show me again; there's still only one go. After it the criteria hold still: changing one changes what I chose, so it comes to me.
 
