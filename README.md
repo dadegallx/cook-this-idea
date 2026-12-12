@@ -11,7 +11,8 @@ I use the metaphor of a kitchen. I'm the manager, and Claude is the chef. Like e
 Usage is simple: type `/cook-this-idea` and your idea, then let the session run. First, Claude asks questions to shape the destination.
 
 ```
-> /cook-this-idea I keep missing review requests on GitHub. Something that nudges me.
+> /cook-this-idea When my Raycast focus timer ends, it just disappears. I want to see
+  I'm over time, then start a break.
 
   What is this for?
   ❯ A tool I'll use every day   (my pick)
@@ -24,22 +25,26 @@ Once the destination is clear, we work out what it takes to get there. Sometimes
 
 ```
   Where we stand
-  Sure    A nudge for review requests, for me, on my Mac.
-  Foggy   How loud the nudge is. Too loud and I'll mute it.   → Prototype
-          Whether GitHub tells us fast enough.                → Try it
+  Sure    A focus timer that shows overtime, then breaks. For me, on my Mac.
+  Foggy   How "over time" looks. Too loud and I'll quit it.   → Prototype
+          Whether the menu bar can show a live count.         → Try it
   Start   Both at once, nothing waits on them.
 
   ❯ Go with your suggestion
     Straight to plan
 ```
 
-Then, in the same session and without losing the flow, come the build, the review, the tasting, and a solid reflection on what could have gone better.
+Then, in the same session and without losing the flow, come the build, the review and the tasting. At the end, Claude looks back with me: where I had to steer it, how the skill read from its side, and where the time went. I pick the ones worth fixing, and those are what I work on the next time I sit down to change the skill. So every job should need a little less of me.
 
 ```
   Looking back
-  You steered me twice, both on the prototype: "smaller", "no sound".
-  Longest wait: 40 minutes, for your GitHub sign-in after the go.
-  Which of these would you want gone next time?
+  Steers    Twice, both on the prototype: "calmer red", "no sound".
+  My side   Nothing told me you like things quiet, so I guessed loud.
+  Clock     Idea to accepted in 3 hours. Longest wait: 30 minutes,
+            for your OK on notifications after the go.
+
+  Which of these are worth fixing in the skill? I'll keep your
+  answer on the job's issue, for when you sit down to change it.
 ```
 
 This should give you an idea of whether it's for you. The experience I want to create is one of flow.
