@@ -1,10 +1,19 @@
 {
   "name": "cook-this-idea",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One skill that carries a job from a vague idea to software you accept. You're the manager, Claude is the chef.",
-  "author": { "name": "Davide Gallo", "url": "https://github.com/dadegallx" },
+  "author": {
+    "name": "Davide Gallo",
+    "url": "https://github.com/dadegallx"
+  },
   "homepage": "https://github.com/dadegallx/cook-this-idea",
   "repository": "https://github.com/dadegallx/cook-this-idea",
   "license": "MIT",
-  "keywords": ["skill", "workflow", "spec", "planning", "acceptance"]
+  "keywords": [
+    "skill",
+    "workflow",
+    "spec",
+    "planning",
+    "acceptance"
+  ]
 }
