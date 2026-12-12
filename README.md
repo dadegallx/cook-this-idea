@@ -33,7 +33,7 @@ Then we work out what it takes to get there: an eval, a prototype, a few archite
     Straight to plan
 ```
 
-Then, in the same session and without breaking the flow, it builds, reviews, and tastes the dish against what we agreed. And it looks back honestly at what could have gone better. Flow is the whole point.
+Then, in the same session and without breaking the flow, it builds, reviews, and tastes the dish against what we agreed. And it looks back honestly at what could have gone better.
 
 ```
   Looking back
@@ -41,6 +41,8 @@ Then, in the same session and without breaking the flow, it builds, reviews, and
   Longest wait: 40 minutes, for your GitHub sign-in after the go.
   Which of these would you want gone next time?
 ```
+
+This should give you an idea whether it's for you. Flow is the whole point.
 
 ## Install
 
