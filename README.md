@@ -1,6 +1,6 @@
 # Cook this idea
 
-The idea is simple: one session runs from shaping an idea to finishing it. Anything that can be split out goes to a nested session.
+The idea is simple: one session runs from shaping an idea to finishing it. Anything that can be split out goes to a nested session. The work goes to them, so the main session stays light and can drive the whole job end to end.
 
 ## The kitchen
 
