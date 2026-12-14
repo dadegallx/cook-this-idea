@@ -105,7 +105,9 @@ In a few places I lean on other skills: [`/impeccable`](https://github.com/pbaka
 
 ## Build YOUR own
 
-It's built and tested with Claude Code. I don't plan to support other runtimes like Codex. Most importantly, this is an opinionated setup, built from how I like to work. Take it as an encouragement to build YOUR own.
+The destination and the fog grew out of Matt Pocock's [wayfinder](https://github.com/mattpocock/skills/tree/main/skills/engineering/wayfinder): name where you're going, then clear the way one decision at a time. The questions at the start were inspired by Garry Tan's [office hours](https://github.com/garrytan/gstack). Looking back at the end builds on the learning loop from [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin). I took these ideas and built on top of them, around how I like to work.
+
+Most importantly, this is an opinionated setup. Take it as an encouragement to build YOUR own.
 
 ## Licence
 
