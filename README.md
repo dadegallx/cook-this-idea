@@ -51,9 +51,52 @@ This should give you an idea of whether it's for you. The experience I want to c
 
 ## Install
 
+The quickest way, from a terminal:
+
+```
+npx skills add dadegallx/cook-this-idea
+```
+
+Want it to update itself when I add more stuff? Install it as a plugin instead.
+
+### In the Claude desktop app
+
+No terminal needed.
+
+1. Open Settings, then Plugins, and click **Find and add more plugins**.
+2. Click **Add** at the top right, then **Add marketplace**.
+
+   ![The Add menu, with Add marketplace highlighted](docs/install/1-add-marketplace.png)
+
+3. Paste this link, click the **Use** line under it, then **Sync**.
+
+   ```
+   https://github.com/dadegallx/cook-this-idea
+   ```
+
+   ![The add marketplace box, with the link pasted](docs/install/2-paste-link.png)
+
+4. Search for `cook-this-idea` and install it.
+
+   ![Searching the plugins for cook-this-idea](docs/install/3-find-plugin.png)
+
+5. Start a new session in the Code tab and type `/cook-this-idea` and your idea.
+
+### In Claude Code
+
 ```
 /plugin marketplace add dadegallx/cook-this-idea
 /plugin install cook-this-idea@cook-this-idea
+```
+
+Claude Code leaves auto-update off for marketplaces you add yourself. To turn it on, run `/plugin`, open the **Marketplaces** tab, pick cook-this-idea and switch auto-update on.
+
+### Codex, ChatGPT and the others?
+
+You're welcome to install it wherever you like, but I've only tested it with Claude. Each model behaves differently, so I can't vouch for how it runs elsewhere. If you're not sure how, paste this into your agent and it'll walk you through it:
+
+```
+Install cook-this-idea from https://github.com/dadegallx/cook-this-idea
 ```
 
 ## What it leans on
