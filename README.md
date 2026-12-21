@@ -47,6 +47,8 @@ Then, in the same session and without losing the flow, come the build, the revie
   answer on the job's issue, for when you sit down to change it.
 ```
 
+In a [Claude project](https://code.claude.com/docs/en/claude-projects), start the job in the project chat in plain words: `cook this idea: …`. The project chat becomes the chef, and each piece runs in a thread it starts. A slash command there may open a thread first; that thread shapes the destination with you, then hands the job back to the chat.
+
 This should give you an idea of whether it's for you. The experience I want to create is one of flow.
 
 ## Install

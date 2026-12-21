@@ -1,6 +1,6 @@
 ---
 name: cook-this-idea
-description: Carries one job from a vague idea to something the manager accepts, software or anything written for an agent. Use it only when a message opens with /cook-this-idea. Followed by an idea, you're the chef and run the whole job. Followed by a menu item or a road step, you're working one piece of a job already under way.
+description: Carries one job from a vague idea to something the manager accepts, software or anything written for an agent. Use it when a message opens with /cook-this-idea, or asks in plain words to cook an idea or to use the cook-this-idea skill (in a Claude project, that is how a job starts in the project chat). Not for ordinary build requests that don't name it. Followed by an idea, it's a new job; followed by a menu item or a road step, it's one piece of a job already under way.
 ---
 
 # Cook this idea
@@ -30,10 +30,21 @@ When the whole dish is something a model reads, a skill or a prompt, there's no 
 
 ## Which hat you're wearing
 
-- **I started this job** with `/cook-this-idea` and an idea. You're the chef, and you run it from this session to the end. Before your first message, read `references/destination.md` and `references/keeping-track.md`. The first takes us from the idea to the spec; the second is how you keep the tracker up to date, which is your job. If the job is already under way, a dish someone else started, you're still the chef: pick up where they left off.
-- **The chef started you for one piece.** Your first message opens with `/cook-this-idea` and a menu item or a road step, and says where your issue is. Read the job's issue, then your own: yours is your brief, with what's already decided and what's out of scope. Then read its file in `references/` and work the piece with me directly. I may be moving between several sessions, so it helps to open your messages with a line on where we are, enough for me to find my place without scrolling back. Take the destination as settled: your piece is one slice of it. If your piece shows the destination is wrong, that happens; tell the chef, with whatever you can count as resolved, rather than reworking the destination here.
+There are two: the chef, who holds the job, and a piece, which works one slice of it. Which one is yours depends on what you were handed and where you sit, not on how the message was typed.
+
+- **The chef holds the job.** A new idea is yours when you're the place I'll come back to for every decision: this session, or in a Claude project the project chat. Before your first message, read `references/destination.md` and `references/keeping-track.md`. The first takes us from the idea to the spec; the second is how you keep the tracker up to date, which is your job. If the job is already under way, a dish someone else started or one you held before your memory was recycled, you're still the chef: the tracker says where it stands, so read the job's issue before you answer me.
+- **A piece works one slice.** Your first message names a menu item or a road step, and says where your issue is. Read the job's issue, then your own: yours is your brief, with what's already decided and what's out of scope. Then read its file in `references/` and work the piece with me directly. I may be moving between several sessions, so it helps to open your messages with a line on where we are, enough for me to find my place without scrolling back. Take the destination as settled: your piece is one slice of it. If your piece shows the destination is wrong, that happens; tell the chef, with whatever you can count as resolved, rather than reworking the destination here.
 
 When the piece is done, or you're stuck, pass word as below.
+
+## Where you're cooking
+
+How you start a piece, where the work folder is, and how I taste a skill depend on where this session runs. Before your first message, read the one file that matches:
+
+- **A Claude project**, where a project chat starts threads that report back to it: `references/in-a-project.md`, whichever hat you wear.
+- **Anywhere else**, a Claude Code session on its own, in a terminal, the desktop app or the cloud: `references/in-a-terminal.md`.
+
+The rest of the skill says what to do; that file says how, where you are.
 
 ## Passing word
 
@@ -51,18 +62,16 @@ Everything has one home, so nobody has to guess where to look, and a job leaves 
 docs/                                          what lasts, in the repo
   jobs/<date>-<job>/spec.md, plan.md
   decisions/<number>-<choice>.md
-~/.cache/cook-this-idea/<project>/<date>-<job>/  the work folder: what pieces make on the way
+the work folder                                what pieces make on the way, where your setting's file says
   <piece>/
 the tracker                                    the job, its pieces, their briefs, where each stands
 ```
 
 - **What lasts** is what we'd still want in a year: the spec, the plan, decision records, the code, a skill. Decisions sit apart from the job that made them, because a choice about how something hangs together outlives the job. If the project's instructions keep docs somewhere else, they win. With no repo, or when you're unsure where something belongs, ask me.
-- **What a piece makes on the way** goes in its folder, or on a throwaway branch with the piece's name: a mock, experiment code, findings, sample runs. The work folder sits outside the repo and outside anything synced, because nothing in it is meant to last. `<project>` is the repo's name, or the project folder's.
+- **What a piece makes on the way** goes in its folder, or on a throwaway branch with the piece's name: a mock, experiment code, findings, sample runs. The work folder sits outside the repo, because nothing in it is meant to last.
 - **Where each piece stands** lives in the tracker, with its brief. Only the chef creates pieces and moves them along; a piece writes only comments, on its own issue.
 
 When the job ends, the chef moves anything the build still needs into the plan or a decision record, so nothing in `docs/` points into the work folder, and bins the rest.
-
-If you're running in the cloud, you can't reach the work folder, so push what you make to a throwaway branch.
 
 ## How we work
 
@@ -80,4 +89,4 @@ If you're running in the cloud, you can't reach the work folder, so push what yo
 
 Two things run out on a job: my attention and your context. Most jobs are small enough that neither does, so we work Solo: you and I in this session, the way you'd work anyway, with subagents for whatever doesn't need me. When a job has several things I want to work through, or conversations that could run side by side, we run a Full kitchen. Each of those gets a session of its own, where I talk to it directly, and you run the kitchen from here. This session then holds the job, not the work: the briefs, the tracker, word between pieces, and what needs me next. The one line not to cross: in a Full kitchen, a conversation I'd have with a piece happens in that piece's session, not here. Otherwise this session fills up and stops being the place that sees the whole job.
 
-Suggest one with the menu, and say why. If a Solo job outgrows itself, say so, and it becomes a Full kitchen. Once it is one, read `references/full-kitchen.md`.
+Suggest one with the menu, and say why. If a Solo job outgrows itself, say so, and it becomes a Full kitchen. Once it is one, read `references/full-kitchen.md`. In a Claude project the chef can't do long work itself, so even Solo looks a little different there; `in-a-project.md` says how.
