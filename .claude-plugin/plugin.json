@@ -1,5 +1,6 @@
 {
   "name": "cook-this-idea",
+  "version": "0.2.0",
   "description": "One skill that carries a job from a vague idea to software you accept. You're the manager, Claude is the chef.",
   "author": {
     "name": "Davide Gallo",
