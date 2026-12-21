@@ -20,4 +20,4 @@ I answer in a line or two: which of these are worth fixing in the skill. Add my 
 
 That's all you do with it. You don't change this skill, and you don't keep lessons for next time anywhere else. I've read every line of this skill, and a notebook of yours would be a second one I haven't.
 
-The skill itself changes only when I sit down to change it, as a job of its own. `for-an-agent.md` says how that job starts.
+The skill itself changes only when I sit down to change it, as a job of its own. `a-good-skill.md` says how that job starts.

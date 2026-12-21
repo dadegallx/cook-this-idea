@@ -22,21 +22,11 @@ Every piece already knows how to report back ("Passing word" in the skill): a me
 
 ## Starting a nested session
 
-Open the brief with `/cook-this-idea` and the menu item or road step, then the piece ("/cook-this-idea Prototype: the settings screen", "/cook-this-idea Plan: the export feature"), and say where its brief is. That loads this skill in the new session and sends it to that file. Start it from a folder where this skill loads.
+Open the brief with `/cook-this-idea` (or the same in words, where your setting's file says to) and the menu item or road step, then the piece ("/cook-this-idea Prototype: the settings screen", "/cook-this-idea Plan: the export feature"), and say where its brief is. That loads this skill in the new session and sends it to that file.
 
-If you have a `start_session` tool, use it, fresh, with a brief and a background. It reports back on its own when its turn ends, and it shows up in my sidebar.
+How you start it, how its word gets back to you, how I open it and how you close it when it's done depend on where we are: your setting's file says (`references/in-a-terminal.md` or `references/in-a-project.md`).
 
-Otherwise, start it as a background session:
-
-```
-claude --bg --model <model> -n <job>-<piece> "<brief>"
-```
-
-A background session can't see who started it, so end its first message with "The chef is the session named `<your name>`." It reports back by messaging you by that name, and the message wakes you, even between my turns. It needs you to have a name (`-n` when you were started). If you have none, look in on the piece with `claude logs <id>` between my answers.
-
-A sample session is the one exception: `references/for-an-agent.md` says how to read it.
-
-When it's something I'll want to open, tell me `claude agents --cwd <the folder you started it from>`: it lists every piece of this job at once, and I open the one I want from there. When a piece is done, `claude stop <id>` and `claude rm <id>`.
+A sample session is different: `references/for-an-agent.md` says how to start and read one.
 
 ## While pieces are out
 
