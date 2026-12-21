@@ -1,6 +1,6 @@
 ---
 name: cook-this-idea
-description: Carries one job from a vague idea to something the manager accepts, software or anything written for an agent. Use it when a message opens with /cook-this-idea, or asks in plain words to cook an idea or to use the cook-this-idea skill (in a Claude project, that is how a job starts in the project chat). Not for ordinary build requests that don't name it. Followed by an idea, it's a new job; followed by a menu item or a road step, it's one piece of a job already under way.
+description: Carries one job from a vague idea to something the manager accepts, software or anything written for an agent. Use it when a message opens with /cook-this-idea, or asks in plain words to cook an idea or to use the cook-this-idea skill. Not for ordinary build requests that don't name it. Followed by an idea, it's a new job; followed by a menu item or a road step, it's one piece of a job already under way.
 ---
 
 # Cook this idea
