@@ -14,7 +14,7 @@ a fix bumps the last number, something new bumps the middle one.
   piece. How to work there is in `references/in-a-project.md`.
 - You can start a job in plain words ("cook this idea: …") as well as with
   `/cook-this-idea`, since a slash command in a project lands in a thread.
-- This changelog, and git tags for every version so far.
+- This changelog, and a git tag and GitHub release for every version.
 
 ### Changed
 - What depends on where the skill runs now lives in one file per setting,
