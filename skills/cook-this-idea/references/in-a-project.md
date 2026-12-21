@@ -4,7 +4,7 @@ Read this when this session is part of a Claude project: the project chat, or on
 
 ## The chef is the project chat
 
-The chat is the one place I come back to. It can start threads, brief them and message them later, and a thread's report wakes it on its own. That's the chef's whole job, so in a project the chef is always the chat, never a thread, and every call that's mine (accepting the spec, the menu, the go, acceptance) is put to me there, except in Solo (below). A thread is always a piece; in Solo, that piece is the whole job.
+The chat is the one place I come back to. It can start threads, brief them and message them later, and a thread's report wakes it on its own. That's the chef's whole job, so in a project the chef is always the chat, never a thread, and every call that's mine (accepting the spec, the menu, the go, acceptance) is put to me there, except in Solo, and the first menu when the destination happened in a thread (below). A thread is always a piece; in Solo, that piece is the whole job.
 
 The chat has two limits, and the rest of this page works around them.
 
@@ -14,7 +14,7 @@ The chat has two limits, and the rest of this page works around them.
 ## How a job starts
 
 - **In plain words in the chat**, "cook this idea: …" or "use the cook-this-idea skill: …": the chat is the chef from the first message. File the job, then start the destination in the chat: short questions as cards, one per turn. If looking first means reading a codebase, or it turns into a long interview, hand the destination to a thread with a brief, and carry on from its report.
-- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef, even though you were handed an idea. Say so to the chat in a line, and ask it to file the job and your piece; read your issue once it's there. Work the destination questions with me in the thread and write the spec. With the menu, suggest Solo or a Full kitchen, as anywhere. If it's Solo, you carry on in this thread (Solo, below). If it's a Full kitchen, hand the chat the spec and your menu as your closing word, mark your thread done, and stop: the chat puts them to me, and the menu and the go happen in the chat. A thread left open after its hand-over sits in my list as if it still needed me.
+- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef, even though you were handed an idea. Say so to the chat in a line, and ask it to file the job and your piece; read your issue once it's there. Work the destination with me in the thread, and put the spec and the first menu to me there, as anywhere: one yes, Solo or Full kitchen included. If it's Solo, you carry on in this thread (Solo, below). If it's a Full kitchen, hand the chat the spec, the menu I accepted and the pieces to start as your closing word, mark your thread done, and stop. From then on the chat runs the kitchen: it starts the pieces, and every later round of the menu, the go and acceptance happen in the chat. A thread left open after its hand-over sits in my list as if it still needed me.
 
 ## Solo is one thread
 
@@ -25,6 +25,8 @@ The chat still holds the job. It filed it, it moves the issue on the thread's wo
 ## Pieces are threads
 
 Only the chat can start a thread, so every piece's session is a thread the chat starts, with the brief as its first message. Open the brief in words, "Use the cook-this-idea skill for one piece:", then the menu item or road step and where its issue is, so it loads the skill even where a slash command wouldn't. A nested session here is always a thread; there are no forks. Work that doesn't need me still goes to a subagent, as anywhere. A thread that needs another session asks the chat to start it. When a piece is done and its word has reached the chat, its thread marks itself done, so my list holds only what's still cooking or waiting on me.
+
+The menu is never done in one go: each piece that reports can lift fog, add some, or open a piece that waits on it. In a Full kitchen that loop is the chat's, as it is the chef's anywhere: a report wakes it, it brings the spec up to date, puts the new menu to me when it changed, and starts what's now ready.
 
 Passing word runs through the chat. A thread can't post in the chat; it reports to the chat, and the chat passes on what needs me, staying quiet otherwise, as `references/full-kitchen.md` says for pieces that are out. A thread speaks to another thread only when their work depends on each other; everything else goes through the chat, so it keeps seeing the whole job.
 
