@@ -10,6 +10,8 @@ In the cloud you can't reach that folder, so push what a piece makes to a throwa
 
 ## Starting a piece's session
 
+Start it from a folder where this skill loads.
+
 If you have a `start_session` tool, use it, fresh, with a brief and a background. It reports back on its own when its turn ends, and it shows up in my sidebar.
 
 Otherwise, start it as a background session:
@@ -38,8 +40,6 @@ cd <room> && claude --bg --setting-sources project --model <model> -n <dish>-i<N
 
 Here, checking it's clean means reading its transcript (in `~/.claude/projects/`, the folder named after the room's path): the skill loaded, and it read nothing outside the room. Check the same for any session it started, and that my memory notes stayed out: no "Memory Index" in its transcript and no reads under `~/.claude/memory`.
 
-With the two lines on who I'm playing, give me the command that shows every sample at once: `claude agents --cwd ~/.cache/kitchen-rooms`. If you can open a terminal tab for me (a `run_in_terminal` tool), run it there, so they're one click away.
-
-When I tell you I'm done with a sample, read its transcript yourself.
+When you tell me who I'm playing, give me the command that shows every sample at once: `claude agents --cwd ~/.cache/kitchen-rooms`. If you can open a terminal tab for me (a `run_in_terminal` tool), run it there, so they're one click away.
 
 When a round is over, stop and remove its sessions (`claude stop <id>`, then `claude rm <id>`) and bin its rooms.

@@ -22,11 +22,11 @@ Every piece already knows how to report back ("Passing word" in the skill): a me
 
 ## Starting a nested session
 
-Open the brief with `/cook-this-idea` and the menu item or road step, then the piece ("/cook-this-idea Prototype: the settings screen", "/cook-this-idea Plan: the export feature"), and say where its brief is. That loads this skill in the new session and sends it to that file.
+Open the brief with `/cook-this-idea` (or the same in words, where your setting's file says to) and the menu item or road step, then the piece ("/cook-this-idea Prototype: the settings screen", "/cook-this-idea Plan: the export feature"), and say where its brief is. That loads this skill in the new session and sends it to that file.
 
-How you start it, how its word gets back to you, how I open it and how you close it when it's done depend on where we are: your setting's file says (`in-a-terminal.md` or `in-a-project.md`).
+How you start it, how its word gets back to you, how I open it and how you close it when it's done depend on where we are: your setting's file says (`references/in-a-terminal.md` or `references/in-a-project.md`).
 
-A sample session is the one exception: `references/for-an-agent.md` says how to read it.
+A sample session is different: `references/for-an-agent.md` says how to start and read one.
 
 ## While pieces are out
 

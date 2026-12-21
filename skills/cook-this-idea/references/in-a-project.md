@@ -8,27 +8,25 @@ The chat is the one place I come back to. It can start threads, brief them and m
 
 The chat has two limits, and the rest of this page works around them.
 
-- **It stays light.** While one of its tool calls runs, it can't read my next message. So long work never happens in the chat: reading code, writing anything longer than a comment, research, building. Quick writes are fine: moving an issue, a comment, a card, putting the page up. Anything longer is a piece, in a thread. That holds in Solo too: in a project, Solo is the chat holding the job and one thread doing all the work with me.
+- **It stays light.** While one of its tool calls runs, it can't read my next message. So long work never happens in the chat: reading a codebase, research, building, a long draft. Quick things are fine: a short question, a look at what I pointed to when it's a page or two, the spec, moving an issue, a comment, rendering and putting up the page. Anything longer is a piece, in a thread. That holds in Solo too: in a project, Solo is the chat holding the job and one thread doing all the work with me.
 - **It forgets.** Its memory is summarized as it grows, and now and then a fresh chat takes over from a summary of recent messages and threads. The fresh one keeps the role, but answers I gave inside a thread don't come with it. So the job lives where a fresh chat reads it: the job's issue, with the spec linked from it. Whenever you can't see how we got here, read the job's issue before you answer me. And an answer that changes the spec lands in the spec, never only in a thread.
 
 ## How a job starts
 
-- **In plain words in the chat**, "cook this idea: …" or "use the cook-this-idea skill: …": the chat is the chef from the first message. File the job, then start the destination in the chat: short questions as cards, one per turn. If it turns into a long interview, hand it to a destination thread with a brief, and carry on from its report.
-- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef. Say so to the chat in a line, and ask it to file the job. Work the destination with me there. When I accept the spec, hand the chat the spec and the menu as your closing word, and stop: the chat takes it from there, and the menu and the go happen in the chat.
+- **In plain words in the chat**, "cook this idea: …" or "use the cook-this-idea skill: …": the chat is the chef from the first message. File the job, then start the destination in the chat: short questions as cards, one per turn. If looking first means reading a codebase, or it turns into a long interview, hand the destination to a thread with a brief, and carry on from its report.
+- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef, even though you were handed an idea. Say so to the chat in a line, and ask it to file the job and your piece; read your issue once it's there. Work the destination questions with me in the thread and write the spec. Then hand the chat the spec and your menu as your closing word, and stop: the chat puts them to me, so accepting the spec, the menu and the go all happen in the chat.
 
 ## Pieces are threads
 
-Only the chat can start a thread, so every piece's session is a thread the chat starts, with the brief as its first message. Open the brief in words, "Use the cook-this-idea skill for one piece:", then the menu item or road step and where its issue is, so it loads the skill even where a slash command wouldn't. Work that doesn't need me still goes to a subagent, as anywhere.
+Only the chat can start a thread, so every piece's session is a thread the chat starts, with the brief as its first message. Open the brief in words, "Use the cook-this-idea skill for one piece:", then the menu item or road step and where its issue is, so it loads the skill even where a slash command wouldn't. A nested session here is always a thread; there are no forks. Work that doesn't need me still goes to a subagent, as anywhere. A thread that needs another session asks the chat to start it.
 
-A thread that needs another session asks the chat, which starts it and files it, so every session I might need to find is in the tracker.
-
-Passing word runs through the chat. A thread can't post in the chat; it reports to the chat, and the chat tells me. A thread speaks to another thread only when their work depends on each other; everything else goes through the chat, so it keeps seeing the whole job.
+Passing word runs through the chat. A thread can't post in the chat; it reports to the chat, and the chat passes on what needs me, staying quiet otherwise, as `references/full-kitchen.md` says for pieces that are out. A thread speaks to another thread only when their work depends on each other; everything else goes through the chat, so it keeps seeing the whole job.
 
 I talk to a piece in its own thread. A message I write in the chat about a piece reaches it only if the chat passes it on, so pass it on.
 
 ## The work folder
 
-The project's files are shared by every thread and outlast them all, so the work folder is a folder there: `jobs/<date>-<job>/<piece>/` in the project's files. What lasts still goes in the repo.
+The project's files are shared by every thread and outlast them all, so the work folder is a folder there: `kitchen/<date>-<job>/<piece>/` in the project's files. What lasts still goes in the repo.
 
 ## Sample runs: a sandbox project
 
@@ -36,5 +34,5 @@ A sample of a skill needs its real surroundings, and in a project those include 
 
 - **A test copy, beside the live one.** Build the draft as a plugin under its own name, the skill inside renamed to match (`cook-this-idea-test` for this skill), so I can upload it without touching the one I use every day.
 - **A fresh project for each run**, with nothing in it its real user wouldn't bring: no memory, no instructions of ours, no notes. A project that watched us design the answer performs for the test.
-- **I drive it.** You can't open another project's threads, so I play the user there and bring back what happened, in words or screenshots. Give me numbered steps, the exact first message, and what to watch for. Checking that it's clean is mine there: the test copy loaded (asking the chat which cook-this-idea skills it sees settles it), and the project was fresh.
+- **I drive it.** You can't open another project's threads, so I play the user there and bring back what happened, in words or screenshots. Give me numbered steps, the exact first message, and what to watch for. Checking that it's clean is mine there, so put it in my steps: the test copy loaded (asking the chat which cook-this-idea skills it sees settles it), and the project was fresh.
 - **To test picking a job back up,** Restart Claude, under Project settings > Advanced, swaps in a fresh chat mid-job.

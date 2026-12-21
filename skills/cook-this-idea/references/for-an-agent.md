@@ -29,9 +29,9 @@ What's being tasted sees only the draft and what its real user would hand it. If
 
 ## When it's a skill: the sample run
 
-A sample is a session started fresh, with only the draft and what its real user would hand it, whose first message is what that user would type. Where it runs, how it loads the draft, how you check it's clean and how you tidy up after depend on where we are: your setting's file has a section on sample runs (`in-a-terminal.md` or `in-a-project.md`).
+A sample is a session started fresh, with only the draft and what its real user would hand it, whose first message is what that user would type. Where it runs, how it loads the draft, how you check it's clean and how you tidy up after depend on where we are: your setting's file has a section on sample runs (`references/in-a-terminal.md` or `references/in-a-project.md`).
 
-Whatever the setting, before I spend time on a sample, check two things: the draft loaded, and nothing of ours reached it (the spec, our notes, my memory). If either fails, the run doesn't count. Fix it and rerun without spending my time. Then tell me in two lines who I'm playing and what to watch for.
+Whatever the setting, before I spend time on a sample, check two things, or where you can't see the sample, have me check them as its first steps: the draft loaded, and nothing of ours reached it (the spec, our notes, my memory). If either fails, the run doesn't count. Fix it and rerun without spending my time. Then tell me in two lines who I'm playing and what to watch for.
 
 A sample can't report back, since its first message is only what its real user would type. So when I tell you I'm done with it, read what happened yourself, or ask me for it where you can't.
 
