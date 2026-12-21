@@ -4,17 +4,23 @@ Read this when this session is part of a Claude project: the project chat, or on
 
 ## The chef is the project chat
 
-The chat is the one place I come back to. It can start threads, brief them and message them later, and a thread's report wakes it on its own. That's the chef's whole job, so in a project the chef is always the chat, never a thread, and every call that's mine (accepting the spec, the menu, the go, acceptance) is put to me there. A thread is always a piece.
+The chat is the one place I come back to. It can start threads, brief them and message them later, and a thread's report wakes it on its own. That's the chef's whole job, so in a project the chef is always the chat, never a thread, and every call that's mine (accepting the spec, the menu, the go, acceptance) is put to me there, except in Solo (below). A thread is always a piece; in Solo, that piece is the whole job.
 
 The chat has two limits, and the rest of this page works around them.
 
-- **It stays light.** While one of its tool calls runs, it can't read my next message. So long work never happens in the chat: reading a codebase, research, building, a long draft. Quick things are fine: a short question, a look at what I pointed to when it's a page or two, the spec, moving an issue, a comment, rendering and putting up the page. Anything longer is a piece, in a thread. That holds in Solo too: in a project, Solo is the chat holding the job and one thread doing all the work with me.
+- **It stays light.** While one of its tool calls runs, it can't read my next message. So long work never happens in the chat: reading a codebase, research, building, a long draft. Quick things are fine: a short question, a look at what I pointed to when it's a page or two, the spec, moving an issue, a comment, rendering and putting up the page. Anything longer is a piece, in a thread.
 - **It forgets.** Its memory is summarized as it grows, and now and then a fresh chat takes over from a summary of recent messages and threads. The fresh one keeps the role, but answers I gave inside a thread don't come with it. So the job lives where a fresh chat reads it: the job's issue, with the spec linked from it. Whenever you can't see how we got here, read the job's issue before you answer me. And an answer that changes the spec lands in the spec, never only in a thread.
 
 ## How a job starts
 
 - **In plain words in the chat**, "cook this idea: …" or "use the cook-this-idea skill: …": the chat is the chef from the first message. File the job, then start the destination in the chat: short questions as cards, one per turn. If looking first means reading a codebase, or it turns into a long interview, hand the destination to a thread with a brief, and carry on from its report.
-- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef, even though you were handed an idea. Say so to the chat in a line, and ask it to file the job and your piece; read your issue once it's there. Work the destination questions with me in the thread and write the spec. Then hand the chat the spec and your menu as your closing word, and stop: the chat puts them to me, so accepting the spec, the menu and the go all happen in the chat.
+- **With `/cook-this-idea <idea>`**, the project may open a thread for it before the chat gets a say. If you're that thread, you're the destination piece, not the chef, even though you were handed an idea. Say so to the chat in a line, and ask it to file the job and your piece; read your issue once it's there. Work the destination questions with me in the thread and write the spec. With the menu, suggest Solo or a Full kitchen, as anywhere. If it's Solo, you carry on in this thread (Solo, below). If it's a Full kitchen, hand the chat the spec and your menu as your closing word, and stop: the chat puts them to me, and the menu and the go happen in the chat.
+
+## Solo is one thread
+
+A Solo job in a project runs in one thread from the destination to accepted, the way Solo runs anywhere: we talk there, and the menu, the go, the build and the tasting happen there. It's the thread that worked the destination, or, when the destination happened in the chat, one thread the chat starts with the spec as its brief. Never a second thread just to hand over.
+
+The chat still holds the job. It filed it, it moves the issue on the thread's word, and it's where I land if I lose my place. So the thread passes word to the chat at each step that's mine: spec accepted, the go, ready to taste, accepted. If the job outgrows one thread, say so: the thread hands the chat what's settled, and the chat becomes the chef of a Full kitchen.
 
 ## Pieces are threads
 
