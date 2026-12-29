@@ -7,6 +7,16 @@ a fix bumps the last number, something new bumps the middle one.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-29
+
+### Changed
+- The install steps now start with Claude.ai, which makes the skill available in cloud
+  sessions too, and say plainly which steps only cover one computer.
+
+### Fixed
+- The old desktop app steps could install the skill on that computer only, so it never
+  showed up in cloud sessions.
+
 ## [0.2.0] - 2026-12-21
 
 ### Added
@@ -44,7 +54,8 @@ a fix bumps the last number, something new bumps the middle one.
 - The cook-this-idea skill, packaged as a Claude Code plugin with its own marketplace,
   under the MIT licence, with a README that walks through a job, start to finish.
 
-[Unreleased]: https://github.com/dadegallx/cook-this-idea/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/dadegallx/cook-this-idea/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/dadegallx/cook-this-idea/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/dadegallx/cook-this-idea/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/dadegallx/cook-this-idea/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/dadegallx/cook-this-idea/releases/tag/v0.1.0

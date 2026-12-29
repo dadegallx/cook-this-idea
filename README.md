@@ -53,24 +53,23 @@ This should give you an idea of whether it's for you. The experience I want to c
 
 ## Install
 
-The quickest way, from a terminal:
+There are two ways, depending on where you want to use it.
 
-```
-npx skills add dadegallx/cook-this-idea
-```
+| | Where it works |
+|---|---|
+| **[On Claude.ai](#on-claudeai)** | Everywhere you use Claude Code with your account, cloud sessions included |
+| **[On one computer](#on-one-computer)** | Only on the computer where you install it |
 
-Want it to update itself when I add more stuff? Install it as a plugin instead.
+If you're not sure, go with Claude.ai. You do it once, and there's no terminal involved.
 
-### In the Claude desktop app
+### On Claude.ai
 
-No terminal needed.
-
-1. Open Settings, then Plugins, and click **Find and add more plugins**.
+1. In your browser, open [claude.ai/customize/plugins](https://claude.ai/customize/plugins). Use the browser even if you have the desktop app, because the app may install it on that computer only.
 2. Click **Add** at the top right, then **Add marketplace**.
 
    ![The Add menu, with Add marketplace highlighted](docs/install/1-add-marketplace.png)
 
-3. Paste this link, click the **Use** line under it, then **Sync**.
+3. If it asks where from, choose **Add from a repository**. Paste this link, click the **Use** line under it, then **Sync**.
 
    ```
    https://github.com/dadegallx/cook-this-idea
@@ -78,20 +77,30 @@ No terminal needed.
 
    ![The add marketplace box, with the link pasted](docs/install/2-paste-link.png)
 
-4. Search for `cook-this-idea` and install it.
+4. Search for `cook-this-idea`, open it and add it. Don't skip this one: until you do, Claude knows where the skill is but hasn't installed it.
 
    ![Searching the plugins for cook-this-idea](docs/install/3-find-plugin.png)
 
-5. Start a new session in the Code tab and type `/cook-this-idea` and your idea.
+5. Start a new Claude Code session and type `/cook-this-idea` and your idea. Sessions you already had open won't have it.
 
-### In Claude Code
+To get my updates without thinking about it, click **Add**, then **Manage marketplaces**, and turn on **Sync automatically** for cook-this-idea.
+
+### On one computer
+
+In Claude Code, type these two lines, one at a time:
 
 ```
 /plugin marketplace add dadegallx/cook-this-idea
 /plugin install cook-this-idea@cook-this-idea
 ```
 
-Claude Code leaves auto-update off for marketplaces you add yourself. To turn it on, run `/plugin`, open the **Marketplaces** tab, pick cook-this-idea and switch auto-update on.
+It won't update itself until you tell it to. Run `/plugin`, open the **Marketplaces** tab, pick cook-this-idea and switch auto-update on.
+
+Or, if you only want the skill and don't mind updating it by hand, run this in a terminal:
+
+```
+npx skills add dadegallx/cook-this-idea
+```
 
 ### Codex, ChatGPT and the others?
 
